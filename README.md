@@ -8,12 +8,12 @@ Attach any [MCP](https://modelcontextprotocol.io) server to pi. The extension sp
 
 ```bash
 # From pi.dev gallery
-pi install https://github.com/earendil-works/pi-mcp-bridge
+pi install https://github.com/tmonk/pi-mcp-bridge
 ```
 
 ```bash
 # Or try without installing
-MCP_SERVER_CMD="python -m my_mcp_server" pi -e https://github.com/earendil-works/pi-mcp-bridge "Run my tool"
+MCP_SERVER_CMD="python -m my_mcp_server" pi -e https://github.com/tmonk/pi-mcp-bridge "Run my tool"
 ```
 
 ## Usage
@@ -56,7 +56,7 @@ MCP_SERVER_DIR=~/projects/my-server pi -p --no-extensions --no-skills "Use the r
 ## Development
 
 ```bash
-git clone https://github.com/earendil-works/pi-mcp-bridge
+git clone https://github.com/tmonk/pi-mcp-bridge
 cd pi-mcp-bridge
 npm install
 npm test

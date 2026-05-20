@@ -42,10 +42,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/earendil-works/pi-mcp-bridge.git"
+    "url": "git+https://github.com/tmonk/pi-mcp-bridge.git"
   },
-  "homepage": "https://github.com/earendil-works/pi-mcp-bridge",
+  "homepage": "https://github.com/tmonk/pi-mcp-bridge",
   "bugs": {
-    "url": "https://github.com/earendil-works/pi-mcp-bridge/issues"
+    "url": "https://github.com/tmonk/pi-mcp-bridge/issues"
   }
 }
